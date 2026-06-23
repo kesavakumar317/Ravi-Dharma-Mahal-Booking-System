@@ -1,0 +1,927 @@
+2026-01-31 20:28:45 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:28:51 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:33:38 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:33:43 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:39:54 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:39:58 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:43:27 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d2e1a72fcca58-82379c24083sm11512479b3a.55 - gsmtp
+
+2026-01-31 20:43:27 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:43:28 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:43:28 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:43:28 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:43:28 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:43:29 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:43:29 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:43:29 - SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-82379c24083sm11512479b3a.55 - gsmtp
+
+2026-01-31 20:43:29 - SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-82379c24083sm11512479b3a.55 - gsmtp
+
+2026-01-31 20:43:29 - SMTP Error: Could not authenticate.
+2026-01-31 20:43:29 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:43:30 - SERVER -> CLIENT: 221 2.0.0 closing connection d2e1a72fcca58-82379c24083sm11512479b3a.55 - gsmtp
+
+2026-01-31 20:43:30 - SMTP Error: Could not authenticate.
+2026-01-31 20:43:30 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:43:32 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d2e1a72fcca58-82379b1ee43sm14138474b3a.4 - gsmtp
+
+2026-01-31 20:43:32 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:43:32 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:43:32 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:43:33 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:43:33 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:43:33 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:43:33 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:43:34 - SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-82379b1ee43sm14138474b3a.4 - gsmtp
+
+2026-01-31 20:43:34 - SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-82379b1ee43sm14138474b3a.4 - gsmtp
+
+2026-01-31 20:43:34 - SMTP Error: Could not authenticate.
+2026-01-31 20:43:34 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:43:34 - SERVER -> CLIENT: 221 2.0.0 closing connection d2e1a72fcca58-82379b1ee43sm14138474b3a.4 - gsmtp
+
+2026-01-31 20:43:34 - SMTP Error: Could not authenticate.
+2026-01-31 20:43:34 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:43:37 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-2a88b414071sm102138785ad.29 - gsmtp
+
+2026-01-31 20:43:37 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:43:37 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:43:37 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:43:38 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:43:38 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:43:38 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:43:38 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:43:39 - SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a88b414071sm102138785ad.29 - gsmtp
+
+2026-01-31 20:43:39 - SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a88b414071sm102138785ad.29 - gsmtp
+
+2026-01-31 20:43:39 - SMTP Error: Could not authenticate.
+2026-01-31 20:43:39 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:43:39 - SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-2a88b414071sm102138785ad.29 - gsmtp
+
+2026-01-31 20:43:39 - SMTP Error: Could not authenticate.
+2026-01-31 20:43:39 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:43:41 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d2e1a72fcca58-82379bfd8d3sm11463029b3a.38 - gsmtp
+
+2026-01-31 20:43:41 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:43:41 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:43:41 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:43:42 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:43:42 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:43:42 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:43:42 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:43:43 - SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-82379bfd8d3sm11463029b3a.38 - gsmtp
+
+2026-01-31 20:43:43 - SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-82379bfd8d3sm11463029b3a.38 - gsmtp
+
+2026-01-31 20:43:43 - SMTP Error: Could not authenticate.
+2026-01-31 20:43:43 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:43:43 - SERVER -> CLIENT: 221 2.0.0 closing connection d2e1a72fcca58-82379bfd8d3sm11463029b3a.38 - gsmtp
+
+2026-01-31 20:43:43 - SMTP Error: Could not authenticate.
+2026-01-31 20:43:43 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:47:49 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 98e67ed59e1d1-3543d5dccc8sm2144079a91.10 - gsmtp
+
+2026-01-31 20:47:49 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:47:50 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:47:50 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:47:50 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:47:50 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:47:50 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:47:50 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:47:51 - SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3543d5dccc8sm2144079a91.10 - gsmtp
+
+2026-01-31 20:47:51 - SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3543d5dccc8sm2144079a91.10 - gsmtp
+
+2026-01-31 20:47:51 - SMTP Error: Could not authenticate.
+2026-01-31 20:47:51 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:47:51 - SERVER -> CLIENT: 221 2.0.0 closing connection 98e67ed59e1d1-3543d5dccc8sm2144079a91.10 - gsmtp
+
+2026-01-31 20:47:51 - SMTP Error: Could not authenticate.
+2026-01-31 20:47:51 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:47:57 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d2e1a72fcca58-82379c54d4dsm13330797b3a.67 - gsmtp
+
+2026-01-31 20:47:57 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:47:57 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:47:57 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:47:58 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:47:58 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:47:58 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:47:58 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:47:59 - SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-82379c54d4dsm13330797b3a.67 - gsmtp
+
+2026-01-31 20:47:59 - SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-82379c54d4dsm13330797b3a.67 - gsmtp
+
+2026-01-31 20:47:59 - SMTP Error: Could not authenticate.
+2026-01-31 20:47:59 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:47:59 - SERVER -> CLIENT: 221 2.0.0 closing connection d2e1a72fcca58-82379c54d4dsm13330797b3a.67 - gsmtp
+
+2026-01-31 20:47:59 - SMTP Error: Could not authenticate.
+2026-01-31 20:47:59 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:48:03 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d2e1a72fcca58-82379c56e20sm12505524b3a.65 - gsmtp
+
+2026-01-31 20:48:03 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:48:03 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:48:03 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:48:04 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:48:04 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:48:04 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:48:04 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:48:05 - SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-82379c56e20sm12505524b3a.65 - gsmtp
+
+2026-01-31 20:48:05 - SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-82379c56e20sm12505524b3a.65 - gsmtp
+
+2026-01-31 20:48:05 - SMTP Error: Could not authenticate.
+2026-01-31 20:48:05 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:48:05 - SERVER -> CLIENT: 221 2.0.0 closing connection d2e1a72fcca58-82379c56e20sm12505524b3a.65 - gsmtp
+
+2026-01-31 20:48:05 - SMTP Error: Could not authenticate.
+2026-01-31 20:48:05 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:48:09 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-2a88b4c3b13sm112145385ad.58 - gsmtp
+
+2026-01-31 20:48:09 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:48:09 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:48:09 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:48:10 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:48:10 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:48:10 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:48:10 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:48:11 - SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a88b4c3b13sm112145385ad.58 - gsmtp
+
+2026-01-31 20:48:11 - SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a88b4c3b13sm112145385ad.58 - gsmtp
+
+2026-01-31 20:48:11 - SMTP Error: Could not authenticate.
+2026-01-31 20:48:11 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:48:11 - SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-2a88b4c3b13sm112145385ad.58 - gsmtp
+
+2026-01-31 20:48:11 - SMTP Error: Could not authenticate.
+2026-01-31 20:48:11 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:48:13 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-2a88b413c1asm96486645ad.28 - gsmtp
+
+2026-01-31 20:48:13 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:48:13 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:48:13 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:48:14 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:48:14 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:48:14 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:48:14 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:48:15 - SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a88b413c1asm96486645ad.28 - gsmtp
+
+2026-01-31 20:48:15 - SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a88b413c1asm96486645ad.28 - gsmtp
+
+2026-01-31 20:48:15 - SMTP Error: Could not authenticate.
+2026-01-31 20:48:15 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:48:15 - SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-2a88b413c1asm96486645ad.28 - gsmtp
+
+2026-01-31 20:48:15 - SMTP Error: Could not authenticate.
+2026-01-31 20:48:15 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:48:17 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 98e67ed59e1d1-3540f3edb50sm11734144a91.13 - gsmtp
+
+2026-01-31 20:48:17 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:48:17 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:48:17 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:48:18 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:48:18 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:48:18 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:48:18 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:48:19 - SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3540f3edb50sm11734144a91.13 - gsmtp
+
+2026-01-31 20:48:19 - SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3540f3edb50sm11734144a91.13 - gsmtp
+
+2026-01-31 20:48:19 - SMTP Error: Could not authenticate.
+2026-01-31 20:48:19 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:48:19 - SERVER -> CLIENT: 221 2.0.0 closing connection 98e67ed59e1d1-3540f3edb50sm11734144a91.13 - gsmtp
+
+2026-01-31 20:48:19 - SMTP Error: Could not authenticate.
+2026-01-31 20:48:19 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:48:21 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 98e67ed59e1d1-353f61dfacdsm13652199a91.10 - gsmtp
+
+2026-01-31 20:48:21 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:48:21 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:48:21 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:48:22 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:48:22 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:48:23 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:48:23 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:48:23 - SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-353f61dfacdsm13652199a91.10 - gsmtp
+
+2026-01-31 20:48:23 - SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-353f61dfacdsm13652199a91.10 - gsmtp
+
+2026-01-31 20:48:23 - SMTP Error: Could not authenticate.
+2026-01-31 20:48:23 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:48:24 - SERVER -> CLIENT: 221 2.0.0 closing connection 98e67ed59e1d1-353f61dfacdsm13652199a91.10 - gsmtp
+
+2026-01-31 20:48:24 - SMTP Error: Could not authenticate.
+2026-01-31 20:48:24 - Error: SMTP Error: Could not authenticate.
+2026-01-31 20:56:24 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 98e67ed59e1d1-353f61dfac1sm17103096a91.9 - gsmtp
+
+2026-01-31 20:56:24 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:56:25 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:56:25 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:56:25 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:56:25 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:56:25 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:56:25 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:56:26 - SERVER -> CLIENT: 235 2.7.0 Accepted
+
+2026-01-31 20:56:26 - CLIENT -> SERVER: MAIL FROM:<kesavanofficial3@gmail.com>
+
+2026-01-31 20:56:26 - SERVER -> CLIENT: 250 2.1.0 OK 98e67ed59e1d1-353f61dfac1sm17103096a91.9 - gsmtp
+
+2026-01-31 20:56:26 - CLIENT -> SERVER: RCPT TO:<kk9405985@hmail.com>
+
+2026-01-31 20:56:27 - SERVER -> CLIENT: 250 2.1.5 OK 98e67ed59e1d1-353f61dfac1sm17103096a91.9 - gsmtp
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: DATA
+
+2026-01-31 20:56:27 - SERVER -> CLIENT: 354 Go ahead 98e67ed59e1d1-353f61dfac1sm17103096a91.9 - gsmtp
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: Date: Sat, 31 Jan 2026 20:56:23 +0100
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: To: kk9405985@hmail.com
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: From: Ravi Dharma Mahal <kesavanofficial3@gmail.com>
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: Subject: Booking Request Received - #18
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: Message-ID: <VuIVWbqJ8j7mih4HPm2TYMeZJniPIsJYYYF0VtsSwk@localhost>
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.1 (https://github.com/PHPMailer/PHPMailer)
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: MIME-Version: 1.0
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: Content-Type: multipart/alternative;
+
+2026-01-31 20:56:27 - CLIENT -> SERVER:  boundary="b1=_VuIVWbqJ8j7mih4HPm2TYMeZJniPIsJYYYF0VtsSwk"
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: --b1=_VuIVWbqJ8j7mih4HPm2TYMeZJniPIsJYYYF0VtsSwk
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: Content-Type: text/plain; charset=us-ascii
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: Dear kesavan,Your booking request for a Marriage on 2026-03-07 has been received.Booking ID: #18Status: Pending ConfirmationWe will contact you shortly.Regards,Ravi Dharma Mahal
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: --b1=_VuIVWbqJ8j7mih4HPm2TYMeZJniPIsJYYYF0VtsSwk
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: Content-Type: text/html; charset=us-ascii
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: <h3>Dear kesavan,</h3><p>Your booking request for a <b>Marriage</b> on <b>2026-03-07</b> has been received.</p><p><b>Booking ID:</b> #18<br><b>Status:</b> Pending Confirmation</p><p>We will contact you shortly.</p><br><p>Regards,<br>Ravi Dharma Mahal</p>
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: --b1=_VuIVWbqJ8j7mih4HPm2TYMeZJniPIsJYYYF0VtsSwk--
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:27 - CLIENT -> SERVER: .
+
+2026-01-31 20:56:28 - SERVER -> CLIENT: 250 2.0.0 OK  1769889384 98e67ed59e1d1-353f61dfac1sm17103096a91.9 - gsmtp
+
+2026-01-31 20:56:28 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:56:29 - SERVER -> CLIENT: 221 2.0.0 closing connection 98e67ed59e1d1-353f61dfac1sm17103096a91.9 - gsmtp
+
+2026-01-31 20:56:31 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-2a88b414f1esm105813885ad.24 - gsmtp
+
+2026-01-31 20:56:31 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:56:31 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:56:31 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:56:31 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:56:31 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:56:32 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:56:32 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:56:32 - SERVER -> CLIENT: 235 2.7.0 Accepted
+
+2026-01-31 20:56:32 - CLIENT -> SERVER: MAIL FROM:<kesavanofficial3@gmail.com>
+
+2026-01-31 20:56:32 - SERVER -> CLIENT: 250 2.1.0 OK d9443c01a7336-2a88b414f1esm105813885ad.24 - gsmtp
+
+2026-01-31 20:56:32 - CLIENT -> SERVER: RCPT TO:<kesavanofficial3@gmail.com>
+
+2026-01-31 20:56:33 - SERVER -> CLIENT: 250 2.1.5 OK d9443c01a7336-2a88b414f1esm105813885ad.24 - gsmtp
+
+2026-01-31 20:56:33 - CLIENT -> SERVER: DATA
+
+2026-01-31 20:56:34 - SERVER -> CLIENT: 354 Go ahead d9443c01a7336-2a88b414f1esm105813885ad.24 - gsmtp
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: Date: Sat, 31 Jan 2026 20:56:29 +0100
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: To: kesavanofficial3@gmail.com
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: From: Ravi Dharma Mahal <kesavanofficial3@gmail.com>
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: Subject: New Booking Alert! - #18
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: Message-ID: <vsAQYW6DP0g06K60lUjEDpAbvjyoBaiwEnSHRI8g@localhost>
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.1 (https://github.com/PHPMailer/PHPMailer)
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: MIME-Version: 1.0
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: Content-Type: multipart/alternative;
+
+2026-01-31 20:56:34 - CLIENT -> SERVER:  boundary="b1=_vsAQYW6DP0g06K60lUjEDpAbvjyoBaiwEnSHRI8g"
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: --b1=_vsAQYW6DP0g06K60lUjEDpAbvjyoBaiwEnSHRI8g
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: Content-Type: text/plain; charset=us-ascii
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: New Booking!Name: kesavanDate: 2026-03-07Phone: 07305640469Email: kk9405985@hmail.comPlease login to admin panel to confirm.
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: --b1=_vsAQYW6DP0g06K60lUjEDpAbvjyoBaiwEnSHRI8g
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: Content-Type: text/html; charset=us-ascii
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: <h3>New Booking!</h3><p><b>Name:</b> kesavan<br><b>Date:</b> 2026-03-07<br><b>Phone:</b> 07305640469<br><b>Email:</b> kk9405985@hmail.com</p><p>Please login to admin panel to confirm.</p>
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: --b1=_vsAQYW6DP0g06K60lUjEDpAbvjyoBaiwEnSHRI8g--
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: 
+
+2026-01-31 20:56:34 - CLIENT -> SERVER: .
+
+2026-01-31 20:56:35 - SERVER -> CLIENT: 250 2.0.0 OK  1769889391 d9443c01a7336-2a88b414f1esm105813885ad.24 - gsmtp
+
+2026-01-31 20:56:35 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:56:36 - SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-2a88b414f1esm105813885ad.24 - gsmtp
+
+2026-01-31 20:59:30 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 98e67ed59e1d1-3540f2f02aasm11225903a91.7 - gsmtp
+
+2026-01-31 20:59:30 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:59:30 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:59:30 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:59:31 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:59:31 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:59:31 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:59:31 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:59:31 - SERVER -> CLIENT: 235 2.7.0 Accepted
+
+2026-01-31 20:59:31 - CLIENT -> SERVER: MAIL FROM:<kesavanofficial3@gmail.com>
+
+2026-01-31 20:59:32 - SERVER -> CLIENT: 250 2.1.0 OK 98e67ed59e1d1-3540f2f02aasm11225903a91.7 - gsmtp
+
+2026-01-31 20:59:32 - CLIENT -> SERVER: RCPT TO:<kk9405985@hmail.com>
+
+2026-01-31 20:59:32 - SERVER -> CLIENT: 250 2.1.5 OK 98e67ed59e1d1-3540f2f02aasm11225903a91.7 - gsmtp
+
+2026-01-31 20:59:32 - CLIENT -> SERVER: DATA
+
+2026-01-31 20:59:33 - SERVER -> CLIENT: 354 Go ahead 98e67ed59e1d1-3540f2f02aasm11225903a91.7 - gsmtp
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: Date: Sat, 31 Jan 2026 20:59:28 +0100
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: To: kk9405985@hmail.com
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: From: Ravi Dharma Mahal <kesavanofficial3@gmail.com>
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: Subject: Booking Request Received - #19
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: Message-ID: <MQ1bdUTNGVwX609hnBLuSkb7MSJY13Y5bHmljk3RsNk@localhost>
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.1 (https://github.com/PHPMailer/PHPMailer)
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: MIME-Version: 1.0
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: Content-Type: multipart/alternative;
+
+2026-01-31 20:59:33 - CLIENT -> SERVER:  boundary="b1=_MQ1bdUTNGVwX609hnBLuSkb7MSJY13Y5bHmljk3RsNk"
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: --b1=_MQ1bdUTNGVwX609hnBLuSkb7MSJY13Y5bHmljk3RsNk
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: Content-Type: text/plain; charset=us-ascii
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: Dear kesavan,Your booking request for a Marriage on 2026-03-07 has been received.Booking ID: #19Status: Pending ConfirmationWe will contact you shortly.Regards,Ravi Dharma Mahal
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: --b1=_MQ1bdUTNGVwX609hnBLuSkb7MSJY13Y5bHmljk3RsNk
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: Content-Type: text/html; charset=us-ascii
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: <h3>Dear kesavan,</h3><p>Your booking request for a <b>Marriage</b> on <b>2026-03-07</b> has been received.</p><p><b>Booking ID:</b> #19<br><b>Status:</b> Pending Confirmation</p><p>We will contact you shortly.</p><br><p>Regards,<br>Ravi Dharma Mahal</p>
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: --b1=_MQ1bdUTNGVwX609hnBLuSkb7MSJY13Y5bHmljk3RsNk--
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:33 - CLIENT -> SERVER: .
+
+2026-01-31 20:59:35 - SERVER -> CLIENT: 250 2.0.0 OK  1769889570 98e67ed59e1d1-3540f2f02aasm11225903a91.7 - gsmtp
+
+2026-01-31 20:59:35 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:59:35 - SERVER -> CLIENT: 221 2.0.0 closing connection 98e67ed59e1d1-3540f2f02aasm11225903a91.7 - gsmtp
+
+2026-01-31 20:59:37 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-2a8bd74e9bbsm82607215ad.95 - gsmtp
+
+2026-01-31 20:59:37 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 20:59:38 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 20:59:38 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 20:59:38 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 20:59:38 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:59:38 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 20:59:38 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 20:59:39 - SERVER -> CLIENT: 235 2.7.0 Accepted
+
+2026-01-31 20:59:39 - CLIENT -> SERVER: MAIL FROM:<kesavanofficial3@gmail.com>
+
+2026-01-31 20:59:39 - SERVER -> CLIENT: 250 2.1.0 OK d9443c01a7336-2a8bd74e9bbsm82607215ad.95 - gsmtp
+
+2026-01-31 20:59:39 - CLIENT -> SERVER: RCPT TO:<kesavanofficial3@gmail.com>
+
+2026-01-31 20:59:40 - SERVER -> CLIENT: 250 2.1.5 OK d9443c01a7336-2a8bd74e9bbsm82607215ad.95 - gsmtp
+
+2026-01-31 20:59:40 - CLIENT -> SERVER: DATA
+
+2026-01-31 20:59:41 - SERVER -> CLIENT: 354 Go ahead d9443c01a7336-2a8bd74e9bbsm82607215ad.95 - gsmtp
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: Date: Sat, 31 Jan 2026 20:59:36 +0100
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: To: kesavanofficial3@gmail.com
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: From: Ravi Dharma Mahal <kesavanofficial3@gmail.com>
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: Subject: New Booking Alert! - #19
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: Message-ID: <47xKOZiDarpF8KIqEVJZQUGW3WLjf4ItmXv3CDTOFN0@localhost>
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.1 (https://github.com/PHPMailer/PHPMailer)
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: MIME-Version: 1.0
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: Content-Type: multipart/alternative;
+
+2026-01-31 20:59:41 - CLIENT -> SERVER:  boundary="b1=_47xKOZiDarpF8KIqEVJZQUGW3WLjf4ItmXv3CDTOFN0"
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: --b1=_47xKOZiDarpF8KIqEVJZQUGW3WLjf4ItmXv3CDTOFN0
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: Content-Type: text/plain; charset=us-ascii
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: New Booking!Name: kesavanDate: 2026-03-07Phone: 07305640469Email: kk9405985@hmail.comPlease login to admin panel to confirm.
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: --b1=_47xKOZiDarpF8KIqEVJZQUGW3WLjf4ItmXv3CDTOFN0
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: Content-Type: text/html; charset=us-ascii
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: <h3>New Booking!</h3><p><b>Name:</b> kesavan<br><b>Date:</b> 2026-03-07<br><b>Phone:</b> 07305640469<br><b>Email:</b> kk9405985@hmail.com</p><p>Please login to admin panel to confirm.</p>
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: --b1=_47xKOZiDarpF8KIqEVJZQUGW3WLjf4ItmXv3CDTOFN0--
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: 
+
+2026-01-31 20:59:41 - CLIENT -> SERVER: .
+
+2026-01-31 20:59:43 - SERVER -> CLIENT: 250 2.0.0 OK  1769889578 d9443c01a7336-2a8bd74e9bbsm82607215ad.95 - gsmtp
+
+2026-01-31 20:59:43 - CLIENT -> SERVER: QUIT
+
+2026-01-31 20:59:43 - SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-2a8bd74e9bbsm82607215ad.95 - gsmtp
+
+2026-01-31 21:02:24 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d2e1a72fcca58-82379b1efa6sm11022416b3a.6 - gsmtp
+
+2026-01-31 21:02:24 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 21:02:24 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 21:02:24 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 21:02:24 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 21:02:24 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 21:02:25 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 21:02:25 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 21:02:25 - SERVER -> CLIENT: 235 2.7.0 Accepted
+
+2026-01-31 21:02:25 - CLIENT -> SERVER: MAIL FROM:<kesavanofficial3@gmail.com>
+
+2026-01-31 21:02:26 - SERVER -> CLIENT: 250 2.1.0 OK d2e1a72fcca58-82379b1efa6sm11022416b3a.6 - gsmtp
+
+2026-01-31 21:02:26 - CLIENT -> SERVER: RCPT TO:<kk9405985@gmail.com>
+
+2026-01-31 21:02:26 - SERVER -> CLIENT: 250 2.1.5 OK d2e1a72fcca58-82379b1efa6sm11022416b3a.6 - gsmtp
+
+2026-01-31 21:02:26 - CLIENT -> SERVER: DATA
+
+2026-01-31 21:02:27 - SERVER -> CLIENT: 354 Go ahead d2e1a72fcca58-82379b1efa6sm11022416b3a.6 - gsmtp
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: Date: Sat, 31 Jan 2026 21:02:22 +0100
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: To: kk9405985@gmail.com
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: From: Ravi Dharma Mahal <kesavanofficial3@gmail.com>
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: Subject: Booking Request Received - #20
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: Message-ID: <MyRXUQhu0ogCNTR95xuMPlFTWxyoMYE5LXamp6y7my4@localhost>
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.1 (https://github.com/PHPMailer/PHPMailer)
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: MIME-Version: 1.0
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: Content-Type: multipart/alternative;
+
+2026-01-31 21:02:27 - CLIENT -> SERVER:  boundary="b1=_MyRXUQhu0ogCNTR95xuMPlFTWxyoMYE5LXamp6y7my4"
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: --b1=_MyRXUQhu0ogCNTR95xuMPlFTWxyoMYE5LXamp6y7my4
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: Content-Type: text/plain; charset=us-ascii
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: Dear kesavan,Your booking request for a Marriage on 2026-03-07 has been received.Booking ID: #20Status: Pending ConfirmationWe will contact you shortly.Regards,Ravi Dharma Mahal
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: --b1=_MyRXUQhu0ogCNTR95xuMPlFTWxyoMYE5LXamp6y7my4
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: Content-Type: text/html; charset=us-ascii
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: <h3>Dear kesavan,</h3><p>Your booking request for a <b>Marriage</b> on <b>2026-03-07</b> has been received.</p><p><b>Booking ID:</b> #20<br><b>Status:</b> Pending Confirmation</p><p>We will contact you shortly.</p><br><p>Regards,<br>Ravi Dharma Mahal</p>
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: --b1=_MyRXUQhu0ogCNTR95xuMPlFTWxyoMYE5LXamp6y7my4--
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:27 - CLIENT -> SERVER: .
+
+2026-01-31 21:02:28 - SERVER -> CLIENT: 250 2.0.0 OK  1769889743 d2e1a72fcca58-82379b1efa6sm11022416b3a.6 - gsmtp
+
+2026-01-31 21:02:28 - CLIENT -> SERVER: QUIT
+
+2026-01-31 21:02:28 - SERVER -> CLIENT: 221 2.0.0 closing connection d2e1a72fcca58-82379b1efa6sm11022416b3a.6 - gsmtp
+
+2026-01-31 21:02:30 - SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-2a88b3eec9fsm107085985ad.8 - gsmtp
+
+2026-01-31 21:02:30 - CLIENT -> SERVER: EHLO localhost
+
+2026-01-31 21:02:31 - SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2409:40f4:1014:d3af:d93c:5951:872:6058]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-01-31 21:02:31 - CLIENT -> SERVER: AUTH LOGIN
+
+2026-01-31 21:02:31 - SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-01-31 21:02:31 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 21:02:32 - SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-01-31 21:02:32 - CLIENT -> SERVER: [credentials hidden]
+2026-01-31 21:02:32 - SERVER -> CLIENT: 235 2.7.0 Accepted
+
+2026-01-31 21:02:32 - CLIENT -> SERVER: MAIL FROM:<kesavanofficial3@gmail.com>
+
+2026-01-31 21:02:33 - SERVER -> CLIENT: 250 2.1.0 OK d9443c01a7336-2a88b3eec9fsm107085985ad.8 - gsmtp
+
+2026-01-31 21:02:33 - CLIENT -> SERVER: RCPT TO:<kesavanofficial3@gmail.com>
+
+2026-01-31 21:02:33 - SERVER -> CLIENT: 250 2.1.5 OK d9443c01a7336-2a88b3eec9fsm107085985ad.8 - gsmtp
+
+2026-01-31 21:02:33 - CLIENT -> SERVER: DATA
+
+2026-01-31 21:02:35 - SERVER -> CLIENT: 354 Go ahead d9443c01a7336-2a88b3eec9fsm107085985ad.8 - gsmtp
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: Date: Sat, 31 Jan 2026 21:02:29 +0100
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: To: kesavanofficial3@gmail.com
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: From: Ravi Dharma Mahal <kesavanofficial3@gmail.com>
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: Subject: New Booking Alert! - #20
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: Message-ID: <zcEuSYTTCWvBqFhTozQZGt2CtYQmjzr4QpSDzoHy5GE@localhost>
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.1 (https://github.com/PHPMailer/PHPMailer)
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: MIME-Version: 1.0
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: Content-Type: multipart/alternative;
+
+2026-01-31 21:02:35 - CLIENT -> SERVER:  boundary="b1=_zcEuSYTTCWvBqFhTozQZGt2CtYQmjzr4QpSDzoHy5GE"
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: --b1=_zcEuSYTTCWvBqFhTozQZGt2CtYQmjzr4QpSDzoHy5GE
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: Content-Type: text/plain; charset=us-ascii
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: New Booking!Name: kesavanDate: 2026-03-07Phone: 07305640469Email: kk9405985@gmail.comPlease login to admin panel to confirm.
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: --b1=_zcEuSYTTCWvBqFhTozQZGt2CtYQmjzr4QpSDzoHy5GE
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: Content-Type: text/html; charset=us-ascii
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: <h3>New Booking!</h3><p><b>Name:</b> kesavan<br><b>Date:</b> 2026-03-07<br><b>Phone:</b> 07305640469<br><b>Email:</b> kk9405985@gmail.com</p><p>Please login to admin panel to confirm.</p>
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: --b1=_zcEuSYTTCWvBqFhTozQZGt2CtYQmjzr4QpSDzoHy5GE--
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: 
+
+2026-01-31 21:02:35 - CLIENT -> SERVER: .
+
+2026-01-31 21:02:36 - SERVER -> CLIENT: 250 2.0.0 OK  1769889751 d9443c01a7336-2a88b3eec9fsm107085985ad.8 - gsmtp
+
+2026-01-31 21:02:36 - CLIENT -> SERVER: QUIT
+
+2026-01-31 21:02:36 - SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-2a88b3eec9fsm107085985ad.8 - gsmtp
+
+2026-02-01 16:57:09 - Error: SMTP Error: Could not connect to SMTP host.
